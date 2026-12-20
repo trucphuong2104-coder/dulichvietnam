@@ -72,3 +72,13 @@ Do not open `index.html` only from your local computer if you want a shareable p
 
 ## Food photography
 The phở and bánh mì gallery cards now use locally bundled generated food photographs, so those two images do not depend on external image hosts.
+
+
+## Full GitHub Pages deployment checklist
+This is a static website. For every section to load, upload the *contents* of this folder to the repository root (not the enclosing folder), preserving exact names and case:
+- `index.html`
+- `assets/` (includes the two food images, Hanoi tour image, character design image, MP4 video, and slide thumbnails)
+- `racing-game/index.html`
+- `Vietnam_Heritage_Presentation.pptx`
+
+In GitHub Pages, publish from branch `main`, folder `/(root)`. Relative URLs (`./assets/...`, `./racing-game/...`) are used so the project site works under `/dulichvietnam/` as well as on localhost. After committing, wait for the Pages deployment to finish, then hard-refresh the page (Ctrl+F5). Do not upload only `index.html` or only the ZIP file.
